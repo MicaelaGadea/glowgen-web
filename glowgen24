@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Glowgen24 – Bienestar & Salud Integral</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: url('https://images.unsplash.com/photo-1554774853-719586f82d77') no-repeat center center/cover;
+        backdrop-filter: blur(4px);
+        color: #fff;
+    }
+
+    header {
+        background: rgba(0,0,0,0.55);
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .section {
+        background: rgba(0,0,0,0.55);
+        margin: 30px auto;
+        padding: 25px;
+        width: 85%;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(255,255,255,0.2);
+    }
+
+    h2 {
+        border-bottom: 1px solid rgba(255,255,255,0.4);
+        padding-bottom: 8px;
+        font-size: 24px;
+    }
+
+    ul {
+        line-height: 1.8;
+        margin-left: -10px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 12px 20px;
+        background: #00d4a0;
+        color: black;
+        border-radius: 8px;
+        margin-top: 12px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    Glowgen24 – Bienestar, Estética & Tecnología en Salud
+</header>
+
+<div class="section">
+    <h2>📲 Contacto</h2>
+    <p><strong>Teléfono / WhatsApp:</strong> +54 9 11 3704-8672</p>
+    <p><strong>Ubicación:</strong> Moreno – Zona Oeste</p>
+</div>
+
+<div class="section">
+    <h2>🧬 Test Epigenético – Análisis Avanzado</h2>
+    <p>Evaluamos más de 800 marcadores epigenéticos para conocer cómo se encuentra tu organismo HOY.</p>
+
+    <h3>Incluye:</h3>
+    <ul>
+        <li>Inflamación y estrés biológico</li>
+        <li>Déficit de vitaminas y minerales</li>
+        <li>Alimentos que mejoran tu metabolismo</li>
+        <li>Función celular y envejecimiento</li>
+        <li>Predisposiciones metabólicas</li>
+    </ul>
+
+    <h3>Especialización:</h3>
+    <p>Interpretación de biomarcadores, diseño de planes alimentarios personalizados y acompañamiento integral.</p>
+</div>
+
+<div class="section">
+    <h2>✨ Depilación Láser – Tecnología de Punta</h2>
+
+    <h3>Beneficios:</h3>
+    <ul>
+        <li>Reduce el crecimiento del vello desde la 1° sesión</li>
+        <li>Menos irritación y foliculitis</li>
+        <li>Apto para pieles claras y morenas</li>
+        <li>Rápido, seguro e indoloro</li>
+    </ul>
+
+    <h3>Contraindicaciones:</h3>
+    <ul>
+        <li>Embarazo</li>
+        <li>Piel recién bronceada</li>
+        <li>Heridas, quemaduras o infecciones en la zona</li>
+        <li>Uso de fotosensibilizantes (consultar previamente)</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>💉 PRP – Plasma Rico en Plaquetas</h2>
+
+    <h3>Beneficios:</h3>
+    <ul>
+        <li>Mejora la calidad de la piel</li>
+        <li>Estimula colágeno natural</li>
+        <li>Reduce líneas finas y manchas</li>
+        <li>Ideal para rostro, cuello y manos</li>
+    </ul>
+
+    <h3>No se recomienda en:</h3>
+    <ul>
+        <li>Embarazo o lactancia</li>
+        <li>Infecciones activas</li>
+        <li>Enfermedades hematológicas</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>🛒 Catálogo de Productos</h2>
+    <p>Accedé al catálogo completo de Arbell:</p>
+    <a href="https://www.hydor.com.ar/productos/" class="btn">Ver Catálogo</a>
+</div>
+
+</body>
+</html>
